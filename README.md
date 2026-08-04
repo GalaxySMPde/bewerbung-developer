@@ -17,3 +17,5 @@ Befehl: Ein einfacher Admin-Befehl /playerstats, der ausgibt, wie viele Spieler 
 
 # Abgabe:
 Ein kurzer Code-Block im Skript-Format (.sk).
+
+Discord: https://discord.gg/eGjpvXV8n
